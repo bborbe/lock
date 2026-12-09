@@ -8,6 +8,10 @@ Please choose versions by [Semantic Versioning](http://semver.org/).
 * MINOR version when you add functionality in a backwards-compatible manner, and
 * PATCH version when you make backwards-compatible bug fixes.
 
+## Unreleased
+
+- chore: update Go to 1.27.5
+
 ## v1.1.1
 
 - chore: remove stale vulnerability ignore IDs that no longer apply (govulncheck, trivy)
